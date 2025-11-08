@@ -1,0 +1,16 @@
+# .gitignore
+
+# Python virtual environments
+venv/
+my_env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Secrets
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
