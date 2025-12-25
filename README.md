@@ -2,7 +2,7 @@
 
 This project is an advanced, cloud-deployed version of an original internship project. It's a full-stack web application that uses deep learning to classify potato leaf diseases and leverages generative AI to provide instant treatment recommendations.
 
-**Live Application URL:** `https://sai-pld-detector-v2-azhu8hyapao4e6b4.azurewebsites.net` (or your app's URL)
+**Live Application URL:** `https://sai-pld-detector-v2-azhu8hyapao4e6b4.azurewebsites.net` (or your app's URL) (currently unavailable due to expiration of my azure student credits)
 
 ![Demo Screenshot](https://i.imgur.com/example.png) ---
 
